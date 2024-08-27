@@ -7,7 +7,12 @@
 
 ***
 ## Overview
-This is an Overview of this track
+This developer-track focuses on below points:
+* Use of Submodel templates
+* Fill with product Information
+* Deploy your Submodels for your Products
+
+The idea of this track is to get acquainted with different submodel-templates published by IDTA. Using these templates, you will model the AASs for your own product and deploy these AASs in the AAS Ecosystem.   
 
 
 ***
