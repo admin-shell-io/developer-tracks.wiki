@@ -25,3 +25,4 @@ AAS Developers
 ***
 ## Prerequisites
 1. Laptop.
+2. REST API Client (e.g., [Postman](https://www.postman.com/downloads/), [Insomnia](https://insomnia.rest/download))
