@@ -1,8 +1,19 @@
 ## Table of Contents
+* [Motivation](#Motivation)
 * [Overview](#Overview)
 * [Target Group](#Target-Group)
 * [Prerequisites](#Prerequisites)
 * [Tutorial](#Tutorial)
+
+***
+## Motivation
+
+AAS as a foundation technology enabling:
+
+* Dataspaces (Manufacturing-X, ...): generate value with data, efficiency gain based on interoperable data exchange, ...
+* Digital Product Passports (DPP): comply with EU regulations while having an interoperable foundation to create value, ...
+
+
 
 
 ***
@@ -21,7 +32,7 @@ AAS Developers, AAS Implementation Experts
 ***
 ## Prerequisites
 1. Laptop
-3. REST API Client (e.g., [Postman](https://www.postman.com/downloads/), [Insomnia](https://insomnia.rest/download))
+3. REST API Client (recommendation [Insomnia](https://insomnia.rest/download))
 
 ***
 ## Tutorial
