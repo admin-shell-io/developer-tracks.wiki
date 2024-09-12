@@ -10,10 +10,8 @@
 
 AAS as a foundation technology enabling:
 
-* Dataspaces (Manufacturing-X, ...): generate value with data, efficiency gain based on interoperable data exchange, ...
-* Digital Product Passports (DPP): comply with EU regulations while having an interoperable foundation to create value, ...
-
-
+* **Dataspaces (Manufacturing-X, ...):** generate value with data, efficiency gain based on interoperable data exchange, ...
+* **Digital Product Passports (DPP):** comply with EU regulations while having an interoperable foundation to create value, ...
 
 
 ***
@@ -42,6 +40,64 @@ AAS Developers, AAS Implementation Experts
 As described in [AAS Spec Part 2 (API) (pp. 20)](https://industrialdigitaltwin.org/wp-content/uploads/2023/06/IDTA-01002-3-0_SpecificationAssetAdministrationShell_Part2_API_.pdf), an AAS infrastructure comprises of the following elements:
 * **AAS repository** stores the data of AAS, Submodels, and Concept Descriptions
 * **AAS registry** are _directories_ that stores AAS IDs, Submodel IDs together with the related endpoints (typically a URL path into a repository or to a single AAS/Submodel)
-* Discovery (servers) supports a fast search and only store copies of essential information, i.e. key value pairs to find IDs by other IDs.
+* **AAS Discovery** (servers) supports a fast search and only store copies of essential information, i.e. key value pairs to find IDs by other IDs.
+
+
+### Example for scenario based on Manufacturing-X
+
+The following Figures depict a simplified example of a scenario based on Manufacturing-X. Note that for the sake of simplicity, some of the elementary components needed for Manufacturing-X are not considered and we will focus on the required components to enable interoperability based on AAS. 
+In this example, a Manufacturer produces a machine that uses components from Supplier A and Supplier B.
+
+<img width="1232" alt="image" src="https://github.com/user-attachments/assets/bd026aa5-2fe7-4ae0-9913-4d94454a2239">
+
+So that the Manufacturer can set all business processes related to the production of a machine, it needs to obtain data related to the components built. Thus, the Manufacturer searches for the digital twins of the components from the suppliers via the AAS registry.
+<img width="1232" alt="image" src="https://github.com/user-attachments/assets/d4307830-db0a-486b-a477-b95f707c69b9">
+
+
+Once the Manufacturer obtains the endpoints to the repositories storing the AAS, the Manufacturer can download it and onboard into its own infrastructure
+<img width="1232" alt="image" src="https://github.com/user-attachments/assets/2a8048d5-18f3-4753-867a-e21c95c3187c">
+
+Based on this scenario, in this tutorial the tasks will have two parts:
+1. Part: Participants looks for an AAS via the Discovery API and download the shell.
+2. Part: Participants modify the downloaded AAS, upload to AAS repository and then register to AAS registry 
+
+### Part 1: Look for an AAS and download it
+
+* Persona: As an engineer, you are looking for components for the machine you are designing.
+* Life-cycle-phase: engineering – design of a machine
+* Goal: use AAS infrastructure to find components and import them into your system.
+
+Tasks description:
+1. Pre-condition: add description to AAS in the Registry
+2. Find an AAS and its ID via the Discovery API
+3. Get the endpoint of the AAS via the Registry Interface
+4. Go to the repository and look for all available AAS
+5. Find out what AAS are representing the type of an asset
+6. Find out what submodels are associated to the AAS
+7. Download the AAS in JSON format
+8. Download the Submodel Digital Nameplate of the selected AAS Type
+
+### Story 2: Look for an AAS and download it
+* Persona: As a master data engineer, you want to create instances of the assets being produced so that it can be handed over to customers
+* Life-cycle: Manufacturing – manufacturer produces assets and provides AAS of asset instances to customers
+* Goal: Create AAS instances out of type and make it available within manufacturer’s data space
+* Requirement: The AAS Instance should have only Digital Nameplate as a Submodel
+
+Tasks description:
+1. Select one AAS type and open it as a JSON using your code editor
+2. Create an empty* AAS instance by modifying the following fields:
+a. Create a new AAS id
+b. Create a new IdShort
+c. Modify the AAS so that is an instance (AssetKind=Instance)
+d. Upload the AAS instance to AASX Server (Repository)
+e. Once it is uploaded, register the AAS in the Registry
+3. Create a instance of Submodel Digital Nameplate
+a. Create a new Submodel id
+b. Create a Serial-Number and assign it to the corresponding property of the Submodel
+c. Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS 
+4. Once it is uploaded, register the AAS and Submodel in the Registry
+5. (optional) ”exchange” AAS with any other participant
+
+(*) empty means here an AAS without any submodels
 
 
