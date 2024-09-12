@@ -107,7 +107,7 @@ Tasks description:
 ***
 
 
-### Story 2: Look for an AAS and download it
+### Story 2: Derive your AAS Instance
 * Persona: As a master data engineer, you want to create instances of the assets being produced so that it can be handed over to customers
 * Life-cycle: Manufacturing – manufacturer produces assets and provides AAS of asset instances to customers
 * Goal: Create AAS instances out of type and make it available within manufacturer’s data space
@@ -115,7 +115,10 @@ Tasks description:
 
 Tasks description:
 1. Select one AAS type and open it as a JSON using your code editor
-2. Create an empty* AAS instance by modifying the following fields:
+
+
+
+2. Create an empty(*) AAS instance by modifying the following fields:
 * Create a new AAS id
 * Create a new IdShort
 * Modify the AAS so that is an instance (AssetKind=Instance)
