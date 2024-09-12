@@ -86,18 +86,18 @@ Tasks description:
 Tasks description:
 1. Select one AAS type and open it as a JSON using your code editor
 2. Create an empty* AAS instance by modifying the following fields:
-a. Create a new AAS id
-b. Create a new IdShort
-c. Modify the AAS so that is an instance (AssetKind=Instance)
-d. Upload the AAS instance to AASX Server (Repository)
-e. Once it is uploaded, register the AAS in the Registry
+* Create a new AAS id
+* Create a new IdShort
+* Modify the AAS so that is an instance (AssetKind=Instance)
+* Upload the AAS instance to AASX Server (Repository)
+* Once it is uploaded, register the AAS in the Registry
 3. Create a instance of Submodel Digital Nameplate
-a. Create a new Submodel id
-b. Create a Serial-Number and assign it to the corresponding property of the Submodel
-c. Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS 
+* Create a new Submodel id
+* Create a Serial-Number and assign it to the corresponding property of the Submodel
+* Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS 
 4. Once it is uploaded, register the AAS and Submodel in the Registry
 5. (optional) ”exchange” AAS with any other participant
 
-(*) empty means here an AAS without any submodels
+> (*) empty means here an AAS without any submodels
 
 
