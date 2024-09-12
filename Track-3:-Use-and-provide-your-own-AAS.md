@@ -4,6 +4,7 @@
 * [Target Group](#Target-Group)
 * [Prerequisites](#Prerequisites)
 * [Tutorial](#Tutorial)
+* [Links](#Links)
 
 ***
 ## Motivation
@@ -99,5 +100,13 @@ Tasks description:
 5. (optional) ”exchange” AAS with any other participant
 
 > (*) empty means here an AAS without any submodels
+
+
+
+***
+## Links
+* AASX Server: https://techday2-repo1.admin-shell-io.com
+* AASX Registry: https://techday2-registry.admin-shell-io.com
+* Swagger UI: https://techday2-repo1.admin-shell-io.com/swagger/index.html 
 
 
