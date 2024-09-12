@@ -44,6 +44,8 @@ As described in [AAS Spec Part 2 (API) (pp. 20)](https://industrialdigitaltwin.o
 * **AAS Discovery** (servers) supports a fast search and only store copies of essential information, i.e. key value pairs to find IDs by other IDs.
 
 
+***
+
 ### Example for scenario based on Manufacturing-X
 
 The following Figures depict a simplified example of a scenario based on Manufacturing-X. Note that for the sake of simplicity, some of the elementary components needed for Manufacturing-X are not considered and we will focus on the required components to enable interoperability based on AAS. 
@@ -54,13 +56,19 @@ In this example, a Manufacturer produces a machine that uses components from Sup
 So that the Manufacturer can set all business processes related to the production of a machine, it needs to obtain data related to the components built. Thus, the Manufacturer searches for the digital twins of the components from the suppliers via the AAS registry.
 <img width="1232" alt="image" src="https://github.com/user-attachments/assets/d4307830-db0a-486b-a477-b95f707c69b9">
 
-
 Once the Manufacturer obtains the endpoints to the repositories storing the AAS, the Manufacturer can download it and onboard into its own infrastructure
 <img width="1232" alt="image" src="https://github.com/user-attachments/assets/2a8048d5-18f3-4753-867a-e21c95c3187c">
 
 Based on this scenario, in this tutorial the tasks will have two parts:
 1. Part: Participants looks for an AAS via the Discovery API and download the shell.
 2. Part: Participants modify the downloaded AAS, upload to AAS repository and then register to AAS registry 
+
+Before starting the following tasks, please make yourself acquainted with the AAS infrastructure used for this tutorial:
+* AASX Server: https://techday2-repo1.admin-shell-io.com
+* AASX Registry: https://techday2-registry.admin-shell-io.com
+* Swagger UI: https://techday2-repo1.admin-shell-io.com/swagger/index.html 
+
+***
 
 ### Part 1: Look for an AAS and download it
 
@@ -69,14 +77,20 @@ Based on this scenario, in this tutorial the tasks will have two parts:
 * Goal: use AAS infrastructure to find components and import them into your system.
 
 Tasks description:
-1. Pre-condition: add description to AAS in the Registry
-2. Find an AAS and its ID via the Discovery API
-3. Get the endpoint of the AAS via the Registry Interface
-4. Go to the repository and look for all available AAS
-5. Find out what AAS are representing the type of an asset
-6. Find out what submodels are associated to the AAS
-7. Download the AAS in JSON format
-8. Download the Submodel Digital Nameplate of the selected AAS Type
+1. Find an AAS and its ID via the Discovery API
+* Start by searching for AAS types based on their descriptors in the AAS registry `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/`
+* Optionally, try to get the descriptor of a specific AAS. For that, use `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/{aasIdentifier}`. Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use tools like https://www.base64encode.org to generate the aasIdentifiers accordingly.
+
+2. Get the endpoint of the AAS via the Registry Interface
+3. Go to the repository and look for all available AAS
+4. Find out what AAS are representing the type of an asset
+5. Find out what submodels are associated to the AAS
+6. Download the AAS in JSON format
+7. Download the Submodel Digital Nameplate of the selected AAS Type
+
+
+***
+
 
 ### Story 2: Look for an AAS and download it
 * Persona: As a master data engineer, you want to create instances of the assets being produced so that it can be handed over to customers
