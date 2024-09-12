@@ -64,9 +64,9 @@ Based on this scenario, in this tutorial the tasks will have two parts:
 2. Part: Participants modify the downloaded AAS, upload to AAS repository and then register to AAS registry 
 
 Before starting the following tasks, please make yourself acquainted with the AAS infrastructure used for this tutorial:
-* AASX Server: https://techday2-repo1.admin-shell-io.com
-* AASX Registry: https://techday2-registry.admin-shell-io.com
-* Swagger UI: https://techday2-repo1.admin-shell-io.com/swagger/index.html 
+* AAS repository: [https://techday2-repo1.admin-shell-io.com](https://techday2-repo1.admin-shell-io.com)
+* AAS registry: [https://techday2-registry.admin-shell-io.com](https://techday2-registry.admin-shell-io.com)
+* Swagger UI: [ https://techday2-repo1.admin-shell-io.com/swagger/index.html ]( https://techday2-repo1.admin-shell-io.com/swagger/index.html )
 
 ***
 
@@ -77,16 +77,31 @@ Before starting the following tasks, please make yourself acquainted with the AA
 * Goal: use AAS infrastructure to find components and import them into your system.
 
 Tasks description:
-1. Find an AAS and its ID via the Discovery API
+1. Find an AAS Type and its ID via the Discovery API
 * Start by searching for AAS types based on their descriptors in the AAS registry `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/`
-* Optionally, try to get the descriptor of a specific AAS. For that, use `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/{aasIdentifier}`. Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use tools like https://www.base64encode.org to generate the aasIdentifiers accordingly.
+* Find out what AAS are representing the type of an asset.
+* Find out what submodels are associated to the AAS.
+* Optionally, try to get the descriptor of a specific AAS. For that, use `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/{aasIdentifier}`. Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use tools like [https://www.base64encode.org](https://www.base64encode.org) to generate the aasIdentifiers accordingly.
+* As a result, you will get a JSON similar to Figure below:
+<img width="536" alt="image" src="https://github.com/user-attachments/assets/579d059d-585d-4b99-bae4-66df3aacb2d1">
+
 
 2. Get the endpoint of the AAS via the Registry Interface
-3. Go to the repository and look for all available AAS
-4. Find out what AAS are representing the type of an asset
-5. Find out what submodels are associated to the AAS
-6. Download the AAS in JSON format
-7. Download the Submodel Digital Nameplate of the selected AAS Type
+* Analyze the outcome of the JSON, select an AAS and find the endpoint of this specific AAS.
+* Example: `https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly96dmVpLm9yZy9kZW1vL2Fhcy9Db250cm9sQ2FiaW5ldA`.
+
+3. Access the selected AAS type in the AAS repository 
+* Based on the selected AAS type, get the endpoint of the AAS repository
+* Example `GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}`
+* Optionally, go to the repository and look for all available AAS
+
+4. Download the AAS in JSON format
+* Example by executing `GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}`
+* Use your client to either directly download the JSON or Copy-Paste the outcome into your code editor.
+
+5. Download the Submodel Digital Nameplate of the selected AAS Type
+* Example by executing `GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{submodelIdentifier}`
+* Note that `submodelIdentifier ` is the Submodel ID in base64url format. Feel free to use tools like [https://www.base64encode.org](https://www.base64encode.org) to generate the aasIdentifiers accordingly.
 
 
 ***
