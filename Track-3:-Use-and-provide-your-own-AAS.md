@@ -116,18 +116,32 @@ Tasks description:
 Tasks description:
 1. Select one AAS type and open it as a JSON using your code editor
 
+* See example in the Figure below
+<img width="970" alt="image" src="https://github.com/user-attachments/assets/f1d15177-0e94-4ea8-8d04-6915592cf608">
 
 
 2. Create an empty(*) AAS instance by modifying the following fields:
 * Create a new AAS id
 * Create a new IdShort
 * Modify the AAS so that is an instance (AssetKind=Instance)
-* Upload the AAS instance to AASX Server (Repository)
-* Once it is uploaded, register the AAS in the Registry
+* Remove the `defaultThumbnail`property:
+<img width="346" alt="image" src="https://github.com/user-attachments/assets/bea2205c-12ac-4e35-ab45-78eaf0ffdf8c">
+
+* Remove the submodel references
+<img width="743" alt="image" src="https://github.com/user-attachments/assets/a2f4766f-962a-4c52-9cde-c481ddc79ead">
+
+* Upload your AAS instance to the AAS repository with `POST  https://techday2-repo1.admin-shell-io.com/shells` and the JSON of your AAS instance as the body.
+
+* Check if your AAS instance has been uploaded by using `GET https://techday2-repo1.admin-shell-io.com/shells`
+
+* Access your AAS instance with `GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}`. Remember that you have to cover the `aasIdentifier` of your AAS instance into base64url([https://www.base64encode.org](https://www.base64encode.org)). 
+
+
 3. Create a instance of Submodel Digital Nameplate
 * Create a new Submodel id
 * Create a Serial-Number and assign it to the corresponding property of the Submodel
-* Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS 
+* Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS
+ 
 4. Once it is uploaded, register the AAS and Submodel in the Registry
 5. (optional) ”exchange” AAS with any other participant
 
