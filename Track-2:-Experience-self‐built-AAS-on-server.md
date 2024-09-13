@@ -58,7 +58,60 @@ Based on this use case, there are three main tasks in this workshop as below:
 3. Add/Remove your component into the Control Cabinet
 
 ### Task 1: Model an AAS for your product
+* Choose a product (an asset) for which you would like to model an AAS.
+* Download the [Template_AASX_File](https://github.com/admin-shell-io/developer-tracks/blob/main/track2/TemplateAAS.aasx) and open it with the package explorer.
+* Use save as to save the file with different name. (Go to File -> Save as...)
+* Enable the Edit mode. (Go to Workspace -> Edit)
 
+![image](https://github.com/user-attachments/assets/c30cd0e3-7d84-4e33-ba29-e67120411a6c)
+
+*  Define your own identifiers for following entities (mandatory):
+1. AAS Id
+2. AAS IdShort
+3. AssetInformation/GlobalAssetId
+4. Submodel Identifiers of all the submodels (Use the button "Rename" to change the identifier.)
+
+![image](https://github.com/user-attachments/assets/bf985bcb-583d-4f0d-8296-45731d27e74e)
+
+* Now the fill out the information about your asset in the submodels.
+
+* To add a thumbnail to the AAS
+1. Click on "Supplemental files"
+2. On the right panel, select the file to be added, select "Embed as thumbnail" as shown in the screenshot below:
+
+Please note "Target filename" gets automatically filled out.
+![image](https://github.com/user-attachments/assets/e8a9544c-c35c-4216-9b10-6f4407016b41)
+
+3. Click on "Add file to package". The file gets listed under "Supplemental files".
+4. Save the AASx file (File -> Save or Ctrl + S)
+5. Disable the edit mode (Workspace -> Edit) to see the added thumbnail.
+
+* To add a file to any AAS-file element
+1. Please make sure that you are in the edit mode.
+2. Select the file element to which you want to add a file.
+3. On the right panel, in the end, "File -> Supplemental file assistance -> Action", click on "Select source file".
+
+![image](https://github.com/user-attachments/assets/76b1c331-ed55-40f3-b2ca-b6eccf044c87)
+
+4. Once the file is selected, click on "Add or update to AASX"
+
+![image](https://github.com/user-attachments/assets/661dcf20-f5dc-4e70-a17e-fedd4b2d4c37)
+
+5. Save the AASx file (File -> Save or Ctrl + S)
+6. Double click on the file element to see the attached file.
+
+### Task 2: Deploy the AAS into one of the AAS repositories
+Once the AAS is modelled completely contact one of th co-ordinators to deploy it in the repository.
+
+### Task 3: Add/Remove your component into the Control Cabinet
+* Create a QR code of the "GlobalAssetId" of your shell.
+* Open the [scanner app](https://dpp40-2-v2.industrialdigitaltwin.org/app/) and click on Add component.
+* Scan the generated QR code of your product.
+* The AAS of your product will automatically be added to the Control cabinet. Please check the PCF Viewer for the same.
+* Similarly the your product can also be removed from the cabinet.
+
+**Note**: Please make sure not to remove other products.
+     
 ***
 ## Links
 * PCF Viewer: https://techday1-pcfviewer.admin-shell-io.com/pcf2
@@ -68,4 +121,5 @@ Based on this use case, there are three main tasks in this workshop as below:
 1. https://techday1-repo1.admin-shell-io.com/
 2. https://techday1-repo2.admin-shell-io.com/
 3. https://techday1-repo3.admin-shell-io.com/
+* QR Code Generator: https://www.qrcode-generator.de/
 
