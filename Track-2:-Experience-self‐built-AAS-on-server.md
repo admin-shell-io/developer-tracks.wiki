@@ -33,3 +33,11 @@ To be provided soon...
 
 ***
 ## Links
+* PCF Viewer: https://techday1-pcfviewer.admin-shell-io.com/pcf2
+* Scanner App: https://dpp40-2-v2.industrialdigitaltwin.org/app/
+* AAS Registry: https://techday1-registry.admin-shell-io.com/
+* AAS Repos: 
+> https://techday1-repo1.admin-shell-io.com/
+> https://techday1-repo2.admin-shell-io.com/
+> https://techday1-repo3.admin-shell-io.com/
+
