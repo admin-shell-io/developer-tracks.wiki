@@ -1,10 +1,18 @@
 ## Table of Contents
+* [Motivation](#Motivation)
 * [Overview](#Overview)
 * [Target Group](#Target-Group)
 * [Prerequisites](#Prerequisites)
 * [Tutorial](#Tutorial)
 * [Links](#Links)
 
+***
+## Motivation
+AAS is used to describe the assets in standardized and semantically unambigious form. The information about the assets is encapsulated in different submodels. 
+
+Through this workshop, the particpants can realise how different submodel templates can be used to describe their asset in different use cases.
+
+For this workshop, the use case of DPP4.0 (also known as ZVEI PCF Control Cabinet) is being used as a reference.
 
 ***
 ## Overview
@@ -29,7 +37,27 @@ AAS Developers, AAS Implementation Experts
 
 ***
 ## Tutorial
-To be provided soon...
+
+### Introduction to the use case
+To meet the anticipated requirements for the digital product passport and to demonstrate a viable technical implementation for companies, the Digital Product Passport for Industry 4.0 ([DPP4.0](https://dpp40.eu/)) concept was developed. The ZVEI-Show-Case PCF@Control Cabinet illustrates how DPP4.0 can be utilized to calculate the product carbon footprint (PCF) for an integrated system (in this case a control cabinet) comprising a range of products from different manufacturers.
+
+### Architecture of the demonstrator
+
+The use case includes
+* Distributed AAS Repositories: Repositories store data from the AASs, Submodels and concept descriptions
+* AAS Registry: Directories in which AAS IDs and Submodel IDs are stored together with the associated endpoints.
+* A PCF client as viewer and calculator
+
+![image](https://github.com/user-attachments/assets/3baca173-38a3-4680-a9f7-4d7273791c06)
+
+
+***
+Based on this use case, there are three main tasks in this workshop as below:
+1. Model an AAS for your product
+2. Deploy the AAS into one of the AAS repositories
+3. Add/Remove your component into the Control Cabinet
+
+### Task 1: Model an AAS for your product
 
 ***
 ## Links
