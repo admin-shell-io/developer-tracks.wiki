@@ -130,9 +130,11 @@ Tasks description:
 * Remove the submodel references
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/a2f4766f-962a-4c52-9cde-c481ddc79ead">
 
-* Upload your AAS instance to the AAS repository with `POST  https://techday2-repo1.admin-shell-io.com/shells` and the JSON of your AAS instance as the body.
+* Upload your AAS instance to the AAS repository with `POST  https://techday2-repo1.admin-shell-io.com/shells` and the JSON of your AAS instance as the body. See example below, you must the response `201 created`
 
-* Check if your AAS instance has been uploaded by using `GET https://techday2-repo1.admin-shell-io.com/shells`
+<img width="1664" alt="image" src="https://github.com/user-attachments/assets/d7c9b479-0e7e-4503-b9d4-704ec1bb70bd">
+
+* Check if your AAS instance has been uploaded by using `GET https://techday2-repo1.admin-shell-io.com/shells` and accessing the UI via `https://techday2-repo1.admin-shell-io.com` in your browser.
 
 * Access your AAS instance with `GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}`. Remember that you have to cover the `aasIdentifier` of your AAS instance into base64url([https://www.base64encode.org](https://www.base64encode.org)). 
 
@@ -141,6 +143,9 @@ Tasks description:
 * Create a new Submodel id
 * Create a Serial-Number and assign it to the corresponding property of the Submodel
 * Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS
+
+<img width="1444" alt="image" src="https://github.com/user-attachments/assets/9865d4a5-9a4d-4f98-9399-ea0a3ab01515">
+
  
 4. Once it is uploaded, register the AAS and Submodel in the Registry
 5. (optional) ”exchange” AAS with any other participant
