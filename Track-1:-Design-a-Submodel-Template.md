@@ -11,8 +11,8 @@
 ## Overview
 This developer-track focuses on below points:
 * Submodel Template Process and Design
-* Modelling of Submodel Templates
-* Leveraging AI for Submodel Template Design and AAS
+* Modelling of AAS using AASPE
+* Leveraging AI for Submodel Template Design and to Generate AAS
 
 This track is designed to familiarize you with the process of designing submodel templates and how to standardize them through the IDTA process. Additionally, you'll learn how to model submodel templates using the AAS Package Explorer and explore how to leverage AI for submodel template design and AAS generation.
 
