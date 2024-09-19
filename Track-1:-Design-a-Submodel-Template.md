@@ -39,7 +39,7 @@ Throughout this track, participants will take on the role of AAS developers with
 
 #### Step 1: Open AASPE and Load the Template
 •	Open AAS Package Explorer (AASPE).
-•	Load the provided AAS template file: Template_Developer_track.aasx.
+•	Load the provided AAS template file:[Template.aasx](https://github.com/admin-shell-io/developer-tracks/blob/main/track2/TemplateAAS.aasx)
 #### Step 2: Fill in the Submodel Information
 Use the information provided in the Developer_Track_submodel_Values.docx to fill in the necessary values of the SME for the submodels. Follow the instructions below to model the AAS using AASPE
 #### Step 3: Save the Submodel Template
