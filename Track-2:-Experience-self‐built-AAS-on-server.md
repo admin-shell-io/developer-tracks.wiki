@@ -26,14 +26,14 @@ The idea of this track is to get acquainted with different submodel-templates pu
 
 ***
 ## Target Group
-AAS Developers, AAS Implementation Experts
+AAS Developers, AAS Implementation Experts, Product Managers
 
 
 ***
 ## Prerequisites
 1. Laptop
 2. Installed AASX Package Explorer (You can install it from [here](https://github.com/eclipse-aaspe/package-explorer/releases/tag/v2024-06-10.alpha))
-3. REST API Client (e.g., [Postman](https://www.postman.com/downloads/), [Insomnia](https://insomnia.rest/download))
+3. REST API Client (e.g., [Postman](https://www.postman.com/downloads/), [Insomnia](https://insomnia.rest/download)), [Bruno](https://www.usebruno.com/downloads)
 
 ***
 ## Tutorial
@@ -73,7 +73,12 @@ Based on this use case, there are three main tasks in this workshop as below:
 
 ![image](https://github.com/user-attachments/assets/bf985bcb-583d-4f0d-8296-45731d27e74e)
 
-* Now the fill out the information about your asset in the submodels.
+* Now fill out the information about your asset in the submodels.
+* Please make sure to change below properties:
+        * Manufacturer Logo
+        * Product Image
+        * Product Name
+        * PCF Value
 
 * To add a thumbnail to the AAS
 1. Click on "Supplemental files"
@@ -101,16 +106,19 @@ Please note "Target filename" gets automatically filled out.
 6. Double click on the file element to see the attached file.
 
 ### Task 2: Deploy the AAS into one of the AAS repositories
-Once the AAS is modelled completely contact one of th co-ordinators to deploy it in the repository.
+Once the AAS is modelled completely contact one of the co-ordinators to deploy it in the repository.
 
 ### Task 3: Add/Remove your component into the Control Cabinet
 * Create a QR code of the "GlobalAssetId" of your shell.
-* Open the [scanner app](https://dpp40-2-v2.industrialdigitaltwin.org/app/) and click on Add component.
+* Open the [scanner app](https://dpp40-2-v2.industrialdigitaltwin.org/app/), preferably on mobile and click on Add component.
 * Scan the generated QR code of your product.
 * The AAS of your product will automatically be added to the Control cabinet. Please check the PCF Viewer for the same.
 * Similarly the your product can also be removed from the cabinet.
 
 **Note**: Please make sure not to remove other products.
+
+* To view the calculated PCF value, please turn the upper right switch of the PCF Viewer as shown in the screenshot below:
+<img width="945" alt="image" src="https://github.com/user-attachments/assets/5408636f-da5c-4beb-9c59-39d766b66303"> 
      
 ***
 ## Links
