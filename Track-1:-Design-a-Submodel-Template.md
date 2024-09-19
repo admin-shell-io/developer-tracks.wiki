@@ -32,7 +32,7 @@ AAS Architects, AAS Developers
 ***
 ## Tutorial
 
-### Task:1 Building a Digital Twin for a Packaging Machine
+### Task:1 Modelling an AAS for a Packaging Machine
 Imagine a company that manufactures high-end packaging machines. The company aims to provide product information in a standardized, machine-readable format using the Asset Administration Shell (AAS). This digital representation of the packaging machines ensures consistency, interoperability within the company's digital ecosystem.
 The process begins by designing a submodel for these packaging machines, capturing key product information and specifications.
 Throughout this track, participants will take on the role of AAS developers within the company, tasked with designing submodels to ensure consistent and effective digital twin for the packaging machines.
