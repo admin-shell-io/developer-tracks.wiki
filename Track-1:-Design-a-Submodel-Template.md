@@ -59,6 +59,8 @@ This tutorial walks you through the process of using the AAS Generator to map th
 * Open the AAS Generator [Link](https://chatgpt.com/g/g-BcWz9NSxA-aas-generator).
 * Use the [SMT_Namplate.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Namplate.docx)  Word document to map the values to the Nameplate submodel.
 * Use the following prompt to map the data from the Word document and generate the Nameplate submodel:
+#####Prompt:Please map the data provided in the Word document SMT_Namplate.docx to the respective submodel and generate an AAS Nameplate submodel. Ensure the data complies with AAS specifications and standards. Provide the output as a downloadable JSON file.
+
 
 
 
