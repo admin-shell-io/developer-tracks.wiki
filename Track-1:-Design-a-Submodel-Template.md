@@ -6,7 +6,7 @@
 * [Target Group](#Target-Group)
 * [Prerequisites](#Prerequisites)
 * [Tutorial](#Tutorial)
-* [Links](#Links)
+
 
 ***
 ## Motivation
