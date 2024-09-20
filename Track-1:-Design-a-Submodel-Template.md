@@ -52,3 +52,16 @@ Throughout this track, participants will take on the role of AAS developers with
 * Once you've entered all the required data, save the AAS template for future use and integration.
 * File > Save your completed AAS file.
 
+### Task 2: Using the AAS Generator to Map Data and Generate AAS Submodels
+This tutorial walks you through the process of using the AAS Generator to map the data from Word documents to generate Asset Administration Shell (AAS) submodels in a JSON format. The generator the submodels comply with AAS specifications and standards.
+
+#### Step 1: Generating the Nameplate Submodel
+* Open the AAS Generator [Link](https://chatgpt.com/g/g-BcWz9NSxA-aas-generator).
+* Use the [SMT_Namplate.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Namplate.docx)  Word document to map the values to the Nameplate submodel.
+* Use the following prompt to map the data from the Word document and generate the Nameplate submodel:
+
+
+
+
+
+
