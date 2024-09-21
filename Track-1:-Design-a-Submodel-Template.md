@@ -59,14 +59,14 @@ This tutorial walks you through the process of using the AAS Generator to map th
 * Open the AAS Generator [Link](https://chatgpt.com/g/g-BcWz9NSxA-aas-generator).
 * Use the [SMT_Namplate.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Namplate.docx)  Word document to map the values to the Nameplate submodel.
 * Use the following prompt to map the data from the Word document and generate the Nameplate submodel:
-* Prompt:Please map the data provided in the Word document SMT_Namplate.docx to the respective submodel and generate an AAS Nameplate submodel. Ensure the data complies with AAS specifications and standards. Provide the output as a downloadable JSON file.
+* Prompt:Map the data provided in the Word document SMT_Namplate.docx to the respective submodel within the Asset Administration Shell (AAS). Generate the complete Technical Data submodel in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as a downloadable JSON file that includes the entire submodel, following AAS schema.
 * Download the JSON file and open it using the AASPE for further validation.
 
 #### Step 2: Generating the Technical Data Submodel
 * Open the AAS Generator [Link](https://chatgpt.com/g/g-BcWz9NSxA-aas-generator).
 * Use the [SMT_Techincal_Data.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Technical_data.docx)  Word document to map the values to the Technical Data submodel.
 * Use the following prompt to map the data from the Word document and generate the Nameplate submodel:
-* Prompt:Please map the data provided in the Word document SMT_Technical_data.docx to the respective submodel and generate an AAS Technical Data submodel. Ensure the data complies with AAS specifications and standards. Provide the output as a downloadable JSON file.
+* Prompt:Map the data provided in the Word document SMT_Technical_data.docx to the respective submodel within the Asset Administration Shell (AAS). Generate the complete Technical Data submodel in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as a downloadable JSON file that includes the entire submodel, following AAS schema.
 * Download the JSON file and open it using the AASPE for further validation.
 
 
