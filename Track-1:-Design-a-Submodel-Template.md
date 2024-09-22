@@ -53,21 +53,68 @@ Throughout this track, participants will take on the role of AAS developers with
 * File > Save your completed AAS file.
 
 ### Task 2: Using the AAS Generator to Map Data and Generate AAS Submodels
-This tutorial walks you through the process of using the AAS Generator to map the data from Word documents to generate Asset Administration Shell (AAS) submodels in a JSON format. The generator the submodels comply with AAS specifications and standards.
+This tutorial walks you through the process of using the AAS Generator to map the data from Word documents to generate Asset Administration Shell (AAS) submodels in a JSON format. The generator ensures the submodels comply with AAS specifications and standards.
 
-#### Step 1: Generating the Nameplate Submodel
+#### Steps: Generating the Nameplate and Technical Data Submodels
 * Open the AAS Generator [Link](https://chatgpt.com/g/g-BcWz9NSxA-aas-generator).
-* Use the [SMT_Namplate.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Namplate.docx)  Word document to map the values to the Nameplate submodel.
-* Use the following prompt to map the data from the Word document and generate the Nameplate submodel:
-* Prompt:Map the data provided in the Word document SMT_Namplate.docx to the respective submodel within the Asset Administration Shell (AAS). Generate the complete Technical Data submodel in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as a downloadable JSON file that includes the entire submodel, following AAS schema.
-* Download the JSON file and open it using the AASPE for further validation.
+* Use the following Word documents to map the values to the respective submodels: 
+> * [SMT_Namplate.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Namplate.docx) for the Nameplate submodel. 
+> * [SMT_Techincal_Data.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Technical_data.docx) for the Technical Data submodel.
+* Use the following prompt to map the data from the Word documents and generate the submodels:
+Prompt: Map the data provided in the Word documents SMT_Namplate.docx and SMT_Technical_data.docx to their respective submodels within the Asset Administration Shell (AAS). Generate the complete Asset administration shell with Nameplate and Technical Data submodels in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as downloadable JSON files that include the entire submodels, following AAS schema.
+* Download the JSON files for both submodels and open them using the AAS Package Explorer (AASPE) for further validation.
 
-#### Step 2: Generating the Technical Data Submodel
+### Task 3: Designing a Submodel for Machine KPIs
+As a machine builder, you want to track the key performance indicators (KPIs) for your machine. To achieve this, you will design a new submodel that contains all the necessary information to calculate the KPIs for the machine. You will use the AAS Generator to create this submodel based on the ISO 22400 standard for KPIs.
+
+#### Steps
 * Open the AAS Generator [Link](https://chatgpt.com/g/g-BcWz9NSxA-aas-generator).
-* Use the [SMT_Techincal_Data.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Technical_data.docx)  Word document to map the values to the Technical Data submodel.
-* Use the following prompt to map the data from the Word document and generate the Nameplate submodel:
-* Prompt:Map the data provided in the Word document SMT_Technical_data.docx to the respective submodel within the Asset Administration Shell (AAS). Generate the complete Technical Data submodel in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as a downloadable JSON file that includes the entire submodel, following AAS schema.
-* Download the JSON file and open it using the AASPE for further validation.
+* Use the following prompt to generate the submodel for Machine KPIs:
+* Prompt: 
+Generate an Asset Administration Shell (AAS) JSON file named "MachinePerformanceIndicators" based on ISO 22400 Key Performance Indicators (KPIs). Each KPI should be represented as a SubmodelElementCollection (SMC). For each KPI and its parameters, ensure the following:
+
+1. Add a semantic ID to each KPI SMC, using the format: "https://admin-shell.io/idta/MachinePerformanceIndicators/{KPI_idShort}".
+2. Add a semantic ID to each property within the SMC, using the format: "https://admin-shell.io/idta/MachinePerformanceIndicators/{property_idShort}".
+
+The KPIs and their corresponding sub-parameters are as follows:
+
+- **Overall Equipment Effectiveness (OEE)**
+    - Formula: OEE = Availability * Effectiveness * QualityRate
+    - Sub-parameters: Availability, Effectiveness, QualityRate
+- **Availability**
+    - Formula: Availability = APT / PBT
+    - Sub-parameters: ActualProductionTime (APT), PlannedBusyTime (PBT)
+- **Throughput Rate**
+    - Formula: ThroughputRate = PQ / AOET
+    - Sub-parameters: ProducedQuantity (PQ), ActualOrderExecutionTime (AOET)
+- **Utilization Efficiency**
+    - Formula: UtilizationEfficiency = APT / AUBT
+    - Sub-parameters: ActualProductionTime (APT), ActualUnitBusyTime (AUBT)
+- **Net Equipment Effectiveness (NEE)**
+    - Formula: NEE = AUPT / PBT * Effectiveness * QualityRate
+    - Sub-parameters: ActualUnitProcessingTime (AUPT), PlannedBusyTime (PBT), Effectiveness, QualityRate
+- **Worker Efficiency**
+    - Formula: WorkerEfficiency = APWT / APAT
+    - Sub-parameters: ActualPersonnelWorkTime (APWT), ActualPersonnelAttendanceTime (APAT)
+- **Scrap Ratio**
+    - Formula: ScrapRatio = SQ / PQ
+    - Sub-parameters: ScrapQuantity (SQ), ProducedQuantity (PQ)
+- **Production Process Ratio**
+    - Formula: ProductionProcessRatio = APT / AOET
+    - Sub-parameters: ActualProductionTime (APT), ActualOrderExecutionTime (AOET)
+- **Quality Ratio**
+    - Formula: QualityRatio = GQ / PQ
+    - Sub-parameters: GoodQuantity (GQ), ProducedQuantity (PQ)
+- **Mean Time to Failure (MTTF)**
+    - Formula: MTTF = TotalOperatingTime / NumberOfFailures
+    - Sub-parameters: TotalOperatingTime, NumberOfFailures
+
+Please ensure that the semantic IDs for each element are generated according to the pattern described above. Output the structure as a downloadable JSON file.
+* Download the JSON files for both submodels and open them using the AAS Package Explorer (AASPE) for further validation.
+
+
+
+
 
 
 
