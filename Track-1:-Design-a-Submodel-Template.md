@@ -61,7 +61,7 @@ This tutorial walks you through the process of using the AAS Generator to map th
 > * [SMT_Namplate.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Namplate.docx) for the Nameplate submodel. 
 > * [SMT_Techincal_Data.docx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/SMT_Technical_data.docx) for the Technical Data submodel.
 * Use the following prompt to map the data from the Word documents and generate the submodels:
-Prompt: Map the data provided in the Word documents SMT_Namplate.docx and SMT_Technical_data.docx to their respective submodels within the Asset Administration Shell (AAS). Generate the complete Asset administration shell with Nameplate and Technical Data submodels in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as downloadable JSON files that include the entire submodels, following AAS schema.
+* Prompt: Map the data provided in the Word documents SMT_Namplate.docx and SMT_Technical_data.docx to their respective submodels within the Asset Administration Shell (AAS). Generate the complete Asset administration shell with Nameplate and Technical Data submodels in compliance with AAS specifications and standards, ensuring all attributes are properly structured. Provide the output as downloadable JSON files that include the entire submodels, following AAS schema.
 * Download the JSON files for both submodels and open them using the AAS Package Explorer (AASPE) for further validation.
 
 ### Task 3: Designing a Submodel for Machine KPIs
