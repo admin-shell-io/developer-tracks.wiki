@@ -33,7 +33,11 @@ AAS Developers, AAS Implementation Experts, Product Managers
 ## Prerequisites
 1. Laptop
 2. Installed AASX Package Explorer (You can install it from [here](https://github.com/eclipse-aaspe/package-explorer/releases/tag/v2024-06-10.alpha))
-3. REST API Client (e.g., [Postman](https://www.postman.com/downloads/), [Insomnia](https://insomnia.rest/download)), [Bruno](https://www.usebruno.com/downloads)
+
+<img width="634" alt="image" src="https://github.com/user-attachments/assets/e3e7d3df-9e61-4c01-b424-03cd0eb3992c">
+
+
+3. REST API Client (e.g., [Postman](https://www.postman.com/downloads/), [Insomnia](https://insomnia.rest/download), [Bruno](https://www.usebruno.com/downloads))
 
 ***
 ## Tutorial
