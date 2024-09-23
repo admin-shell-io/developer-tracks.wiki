@@ -139,7 +139,7 @@ https://industrialdigitaltwin.sharepoint.com/:f:/r/sites/TechDays2024-DeveloperT
 
 ***
 ## Communication
-An MS Teams channel has been created to communicate among the participants with regards to this developer-track as below:
+An MS Teams channel has been created under "IDTA MS Teams" to communicate among the participants with regards to this developer-track as below:
 
 <img width="204" alt="image" src="https://github.com/user-attachments/assets/850c207f-fa4d-4d89-9abf-94be0803dabe">
 
