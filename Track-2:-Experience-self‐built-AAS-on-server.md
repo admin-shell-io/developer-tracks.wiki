@@ -110,7 +110,7 @@ Please note "Target filename" gets automatically filled out.
 6. Double click on the file element to see the attached file.
 
 ### Task 2: Deploy the AAS into one of the AAS repositories
-Once the AAS is modelled completely contact one of the co-ordinators to deploy it in the repository.
+Once the AAS is modelled completely, upload the file at https://industrialdigitaltwin.sharepoint.com/:f:/s/msteams_eeab25/ErKydUlUv_5AnZagsnhgXRQBaLHWHvWNAPEVOR_asemAYA?e=RpbH8t and contact one of the co-ordinators to deploy it in the repository.
 
 ### Task 3: Add/Remove your component into the Control Cabinet
 * Create a QR code of the "GlobalAssetId" of your shell.
