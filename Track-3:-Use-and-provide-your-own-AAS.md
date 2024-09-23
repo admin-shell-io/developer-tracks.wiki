@@ -141,8 +141,26 @@ Tasks description:
 
 
 3. Create a instance of Submodel Digital Nameplate
+* As a reference for this task, get the Submodel Digital Nameplate from the AAS Type. To get a Submodel, you use the endpoint `/shells/{AASIdentifier}/submodels/{SubmodelIdentifier}` whereas the `SubmodelIdentifier}` is the Submodel id. For example, `GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ/submodels/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMS9zdWJtb2RlbHMvTmFtZXBsYXRl`
 * Create a new Submodel id
 * Create a Serial-Number and assign it to the corresponding property of the Submodel
+```
+    {
+      "idShort": "SerialNumber",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "0173-1#02-AAM556#002"
+          }
+        ]
+      },
+      "valueType": "xs:string",
+      "value": "{PUT YOUR SERIAL NUMBER HERE}",
+      "modelType": "Property"
+    },
+```
 * Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS
 
 <img width="1444" alt="image" src="https://github.com/user-attachments/assets/9865d4a5-9a4d-4f98-9399-ea0a3ab01515">
