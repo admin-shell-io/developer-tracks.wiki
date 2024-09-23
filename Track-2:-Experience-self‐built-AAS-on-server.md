@@ -112,7 +112,7 @@ Please note "Target filename" gets automatically filled out.
 
 ### Task 2: Deploy the AAS into one of the AAS repositories
 Once the AAS is modelled completely, upload the file at 
-https://industrialdigitaltwin.sharepoint.com/:f:/r/sites/TechDays2024-DeveloperTracks/Freigegebene%20Dokumente/AASX%20Files?csf=1&web=1&e=SZM6GF and contact one of the co-ordinators to deploy it in the repository.
+https://industrialdigitaltwin.sharepoint.com/:f:/r/sites/TechDays2024-DeveloperTracks/Freigegebene%20Dokumente/AASX%20Files?csf=1&web=1&e=SZM6GF or send it juilee.tikekar@idtwin.org, and contact one of the co-ordinators to deploy it in the repository.
 
 ### Task 3: Add/Remove your component into the Control Cabinet
 * Create a QR code of the "GlobalAssetId" of your shell.
