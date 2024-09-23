@@ -60,8 +60,8 @@ Once the Manufacturer obtains the endpoints to the repositories storing the AAS,
 <img width="1232" alt="image" src="https://github.com/user-attachments/assets/2a8048d5-18f3-4753-867a-e21c95c3187c">
 
 Based on this scenario, in this tutorial the tasks will have two parts:
-1. Part: Participants looks for an AAS via the Discovery API and download the shell.
-2. Part: Participants modify the downloaded AAS, upload to AAS repository and then register to AAS registry 
+**1. Part:** Participants looks for an AAS via the Discovery API and download the shell.
+**2. Part:** Participants modify the downloaded AAS, upload to AAS repository and then register to AAS registry 
 
 Before starting the following tasks, please make yourself acquainted with the AAS infrastructure used for this tutorial:
 * AAS repository: [https://techday2-repo1.admin-shell-io.com](https://techday2-repo1.admin-shell-io.com)
@@ -78,17 +78,27 @@ Before starting the following tasks, please make yourself acquainted with the AA
 
 Tasks description:
 1. Find an AAS Type and its ID via the Discovery API
-* Start by searching for AAS types based on their descriptors in the AAS registry `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/`
+* Start by searching for AAS types based on their descriptors in the AAS registry 
+```
+GET https://techday2-registry.admin-shell-io.com/shell-descriptors/
+```
 * Find out what AAS are representing the type of an asset.
 * Find out what submodels are associated to the AAS.
-* Optionally, try to get the descriptor of a specific AAS. For that, use `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/{aasIdentifier}`. Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use tools like [https://www.base64encode.org](https://www.base64encode.org) to generate the aasIdentifiers accordingly.
+* Optionally, try to get the descriptor of a specific AAS. For that, use 
+```
+GET https://techday2-registry.admin-shell-io.com/shell-descriptors/{aasIdentifier}
+``` 
+Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use tools like [https://www.base64encode.org](https://www.base64encode.org) to generate the aasIdentifiers accordingly.
 * As a result, you will get a JSON similar to Figure below:
 <img width="536" alt="image" src="https://github.com/user-attachments/assets/579d059d-585d-4b99-bae4-66df3aacb2d1">
 
 
 2. Get the endpoint of the AAS via the Registry Interface
 * Analyze the outcome of the JSON, select an AAS and find the endpoint of this specific AAS.
-* Example: `https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly96dmVpLm9yZy9kZW1vL2Fhcy9Db250cm9sQ2FiaW5ldA`.
+* Example: 
+```
+https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly96dmVpLm9yZy9kZW1vL2Fhcy9Db250cm9sQ2FiaW5ldA
+```
 
 3. Access the selected AAS type in the AAS repository 
 * Based on the selected AAS type, get the endpoint of the AAS repository
@@ -100,7 +110,10 @@ Tasks description:
 * Use your client to either directly download the JSON or Copy-Paste the outcome into your code editor.
 
 5. Download the Submodel Digital Nameplate of the selected AAS Type
-* Example by executing `GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{submodelIdentifier}`
+* Example by executing 
+```
+GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{submodelIdentifier}
+```
 * Note that `submodelIdentifier ` is the Submodel ID in base64url format. Feel free to use tools like [https://www.base64encode.org](https://www.base64encode.org) to generate the aasIdentifiers accordingly.
 
 
@@ -130,19 +143,38 @@ Tasks description:
 * Remove the submodel references
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/a2f4766f-962a-4c52-9cde-c481ddc79ead">
 
-* Upload your AAS instance to the AAS repository with `POST  https://techday2-repo1.admin-shell-io.com/shells` and the JSON of your AAS instance as the body. See example below, you must the response `201 created`
+* Upload your AAS instance to the AAS repository with 
+```
+POST  https://techday2-repo1.admin-shell-io.com/shells``` 
+and the JSON of your AAS instance as the body. See example below, you must the response `201 created`
 
 <img width="1161" alt="367192972-d7c9b479-0e7e-4503-b9d4-704ec1bb70bd" src="https://github.com/user-attachments/assets/6452d43e-f24a-4d23-abbc-7b043ed8290e">
 
 
-* Check if your AAS instance has been uploaded by using `GET https://techday2-repo1.admin-shell-io.com/shells` and accessing the UI via `https://techday2-repo1.admin-shell-io.com` in your browser.
+* Check if your AAS instance has been uploaded by using 
+```
+GET https://techday2-repo1.admin-shell-io.com/shells
+``` 
+and accessing the UI via `https://techday2-repo1.admin-shell-io.com` in your browser.
 
-* Access your AAS instance with `GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}`. Remember that you have to cover the `aasIdentifier` of your AAS instance into base64url([https://www.base64encode.org](https://www.base64encode.org)). 
+* Access your AAS instance with 
+```
+GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}
+``` 
+Remember that you have to cover the `aasIdentifier` of your AAS instance into base64url([https://www.base64encode.org](https://www.base64encode.org)). 
 
 
 3. Create a instance of Submodel Digital Nameplate
-* As a reference for this task, get the Submodel Digital Nameplate from the AAS Type. To get a Submodel, you use the endpoint `/shells/{AASIdentifier}/submodels/{SubmodelIdentifier}` whereas the `SubmodelIdentifier}` is the Submodel id. For example, `GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ/submodels/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMS9zdWJtb2RlbHMvTmFtZXBsYXRl`
-* Create a new Submodel id
+* As a reference for this task, get the Submodel Digital Nameplate from the AAS Type. To get a Submodel, you use the endpoint 
+```
+/shells/{AASIdentifier}/submodels/{submodelIdentifier}
+``` 
+whereas the `submodelIdentifier}` is the Submodel id. 
+For example, 
+```GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ/submodels/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMS9zdWJtb2RlbHMvTmFtZXBsYXRl
+```
+* Create a new Submodel id (`"id": "{your new submodel ID}"`)
+
 * Create a Serial-Number and assign it to the corresponding property of the Submodel
 ```
     {
@@ -161,11 +193,16 @@ Tasks description:
       "modelType": "Property"
     },
 ```
-* Upload the AAS Submodel to AASX Server (Repository) by using aasIdentifier of your AAS
+* Upload the AAS Submodel to AASX Server (Repository) with `PUT https://techday2-repo1.admin-shell-io.com/submodels` by using `aasIdentifier` of your AAS as a Parameter as shown below
 
 <img width="1444" alt="image" src="https://github.com/user-attachments/assets/9865d4a5-9a4d-4f98-9399-ea0a3ab01515">
 
- 
+* Optionally, you can directly access the property `SerialNumber` via the API 
+```
+https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{submodelIdentifier}/submodel-elements/SerialNumber
+```
+and feel free to change it.
+
 4. Once it is uploaded, register the AAS and Submodel in the Registry
 5. (optional) ”exchange” AAS with any other participant
 
