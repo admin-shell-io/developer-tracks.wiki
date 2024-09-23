@@ -203,7 +203,65 @@ https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{subm
 ```
 and feel free to change it.
 
-4. Once it is uploaded, register the AAS and Submodel in the Registry
+4. Once it is uploaded, register the AAS and Submodel in the Registry.
+* Chose an example from `GET https://techday2-registry.admin-shell-io.com/shell-descriptors/`
+* Or alternatively use the following example by updating it with the identifiers of your AAS and submodels
+
+```
+{
+	"assetKind": "NotApplicable",
+	"endpoints": [
+		{
+			"interface": "AAS-1.0",
+			"protocolInformation": {
+				"href": "https://techday1-repo2.admin-shell-io.com/shells/{your AASIdentifier}"
+			}
+		}
+	],
+	"globalAssetId": "{globalAssetID of your AAS}",
+	"idShort": "{your AAS idShort}",
+	"id": "https://dpp40.harting.com/shells/ZSN1",
+	"specificAssetIds": [
+		{
+			"name": "assetKind",
+			"value": "Type",
+			"externalSubjectId": {
+				"type": "ExternalReference",
+				"keys": [
+					{
+						"type": "GlobalReference",
+						"value": "assetKind"
+					}
+				]
+			}
+		}
+	],
+	"submodelDescriptors": [
+		{
+			"endpoints": [
+				{
+					"interface": "SUBMODEL-1.0",
+					"protocolInformation": {
+						"href": "https://techday1-repo2.admin-shell-io.com/shells/{your AASIdentifier}/submodels/{your Digital Nameplate Submode ID}"
+					}
+				}
+			],
+			"idShort": "DigitalNameplate",
+			"id": "{your Digital Nameplate Submode ID}",
+			"semanticId": {
+				"type": "ExternalReference",
+				"keys": [
+					{
+						"type": "GlobalReference",
+						"value": "https://admin-shell.io/zvei/nameplate/2/0/Nameplate"
+					}
+				]
+			}
+		}
+	]
+}
+```
+* Upload it with `PUT https://techday2-registry.admin-shell-io.com/shell-descriptors/` by using your JSON as body.
 5. (optional) ”exchange” AAS with any other participant
 
 > (*) empty means here an AAS without any submodels
