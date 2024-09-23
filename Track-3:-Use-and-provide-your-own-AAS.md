@@ -145,7 +145,8 @@ Tasks description:
 
 * Upload your AAS instance to the AAS repository with 
 ```
-POST  https://techday2-repo1.admin-shell-io.com/shells``` 
+POST  https://techday2-repo1.admin-shell-io.com/shells
+``` 
 and the JSON of your AAS instance as the body. See example below, you must the response `201 created`
 
 <img width="1161" alt="367192972-d7c9b479-0e7e-4503-b9d4-704ec1bb70bd" src="https://github.com/user-attachments/assets/6452d43e-f24a-4d23-abbc-7b043ed8290e">
@@ -169,9 +170,10 @@ Remember that you have to cover the `aasIdentifier` of your AAS instance into ba
 ```
 /shells/{AASIdentifier}/submodels/{submodelIdentifier}
 ``` 
-whereas the `submodelIdentifier}` is the Submodel id. 
+whereas the `{submodelIdentifier}` is the Submodel id. 
 For example, 
-```GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ/submodels/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMS9zdWJtb2RlbHMvTmFtZXBsYXRl
+```
+GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ/submodels/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMS9zdWJtb2RlbHMvTmFtZXBsYXRl
 ```
 * Create a new Submodel id (`"id": "{your new submodel ID}"`)
 
