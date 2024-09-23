@@ -5,6 +5,7 @@
 * [Prerequisites](#Prerequisites)
 * [Tutorial](#Tutorial)
 * [Links](#Links)
+* [Communication](#Communication)
 
 ***
 ## Motivation
@@ -135,4 +136,11 @@ https://industrialdigitaltwin.sharepoint.com/:f:/r/sites/TechDays2024-DeveloperT
 2. https://techday1-repo2.admin-shell-io.com/
 3. https://techday1-repo3.admin-shell-io.com/
 * QR Code Generator: https://www.qrcode-generator.de/
+
+***
+##Communication
+An MS Teams channel has been created to communicate among the participants with regards to this developer-track as below:
+
+<img width="204" alt="image" src="https://github.com/user-attachments/assets/850c207f-fa4d-4d89-9abf-94be0803dabe">
+
 
