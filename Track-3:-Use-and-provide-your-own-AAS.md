@@ -120,11 +120,11 @@ Tasks description:
 <img width="970" alt="image" src="https://github.com/user-attachments/assets/f1d15177-0e94-4ea8-8d04-6915592cf608">
 
 
-2. Create an empty(*) AAS instance by modifying the following fields:
+2. Create an empty AAS instance by modifying the following fields:
 * Create a new AAS id
 * Create a new IdShort
-* Modify the AAS so that is an instance (AssetKind=Instance)
-* Remove the `defaultThumbnail`property:
+* Modify the AAS so that is an instance (`AssetKind = Instance`)
+* Remove the `defaultThumbnail` property:
 <img width="346" alt="image" src="https://github.com/user-attachments/assets/bea2205c-12ac-4e35-ab45-78eaf0ffdf8c">
 
 * Remove the submodel references
@@ -132,7 +132,8 @@ Tasks description:
 
 * Upload your AAS instance to the AAS repository with `POST  https://techday2-repo1.admin-shell-io.com/shells` and the JSON of your AAS instance as the body. See example below, you must the response `201 created`
 
-<img width="1664" alt="image" src="https://github.com/user-attachments/assets/d7c9b479-0e7e-4503-b9d4-704ec1bb70bd">
+<img width="1161" alt="367192972-d7c9b479-0e7e-4503-b9d4-704ec1bb70bd" src="https://github.com/user-attachments/assets/6452d43e-f24a-4d23-abbc-7b043ed8290e">
+
 
 * Check if your AAS instance has been uploaded by using `GET https://techday2-repo1.admin-shell-io.com/shells` and accessing the UI via `https://techday2-repo1.admin-shell-io.com` in your browser.
 
