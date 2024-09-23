@@ -158,6 +158,7 @@ Tasks description:
 ## Links
 * AASX Server: https://techday2-repo1.admin-shell-io.com
 * AASX Registry: https://techday2-registry.admin-shell-io.com
-* Swagger UI: https://techday2-repo1.admin-shell-io.com/swagger/index.html 
+* Swagger UI: https://techday2-repo1.admin-shell-io.com/swagger/index.html
+* Base64url converter: https://www.base64encode.org/ 
 
 
