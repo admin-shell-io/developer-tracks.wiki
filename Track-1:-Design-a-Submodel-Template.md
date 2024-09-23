@@ -39,7 +39,7 @@ Throughout this track, participants will take on the role of AAS developers with
 
 #### Step 1: Open AASPE and Load the Template
 * Open AAS Package Explorer (AASPE).
-* Load the provided AAS template file:[Template.aasx](https://github.com/admin-shell-io/developer-tracks/blob/main/track2/TemplateAAS.aasx)
+* Load the provided AAS template file:[Template.aasx](https://github.com/admin-shell-io/developer-tracks/blob/main/Track1/Template_Developer_track.aasx)
 
 ![image](https://github.com/user-attachments/assets/e88a1022-4602-4d7f-bb23-15d29380905c)
 
