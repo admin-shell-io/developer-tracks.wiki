@@ -182,7 +182,7 @@ GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5
 ```
 * Create a new Submodel id (`"id": "{your new submodel ID}"`)
 
-* Create a Serial-Number and assign it to the corresponding property of the Submodel
+* Create a Serial-Number and assign it to the corresponding property of the Submodel.
 ```
     {
       "idShort": "SerialNumber",
@@ -221,7 +221,7 @@ and feel free to change it.
 		{
 			"interface": "AAS-1.0",
 			"protocolInformation": {
-				"href": "https://techday2-repo1.admin-shell-io.com/shells/{your AASIdentifier}"
+				"href": "https://techday2-repo1.admin-shell-io.com/shells/{your base64 encoded AASIdentifier}"
 			}
 		}
 	],
@@ -249,7 +249,7 @@ and feel free to change it.
 				{
 					"interface": "SUBMODEL-1.0",
 					"protocolInformation": {
-						"href": "https://techday2-repo1.admin-shell-io.com/shells/{your AASIdentifier}/submodels/{your Digital Nameplate Submode ID}"
+						"href": "https://techday2-repo1.admin-shell-io.com/shells/{your base64 encoded AASIdentifier}/submodels/{your base64 encoded Digital Nameplate Submode ID}"
 					}
 				}
 			],
