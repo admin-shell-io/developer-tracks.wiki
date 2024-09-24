@@ -95,7 +95,12 @@ Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use to
 
 2. Get the endpoint of the AAS via the Registry Interface
 * Analyze the outcome of the JSON, select an AAS and find the endpoint of this specific AAS.
-* Example: 
+* Example:
+```
+https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ
+```
+
+old example to "wrong" repository: 
 ```
 https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly96dmVpLm9yZy9kZW1vL2Fhcy9Db250cm9sQ2FiaW5ldA
 ```
@@ -112,7 +117,7 @@ https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly96dmVpLm9yZy9kZW1vL2F
 5. Download the Submodel Digital Nameplate of the selected AAS Type
 * Example by executing 
 ```
-GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{submodelIdentifier}
+GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}/submodels/{submodelIdentifier}
 ```
 * Note that `submodelIdentifier ` is the Submodel ID in base64url format. Feel free to use tools like [https://www.base64encode.org](https://www.base64encode.org) to generate the aasIdentifiers accordingly.
 
