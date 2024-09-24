@@ -216,13 +216,13 @@ and feel free to change it.
 		{
 			"interface": "AAS-1.0",
 			"protocolInformation": {
-				"href": "https://techday1-repo2.admin-shell-io.com/shells/{your AASIdentifier}"
+				"href": "https://techday2-repo1.admin-shell-io.com/shells/{your AASIdentifier}"
 			}
 		}
 	],
 	"globalAssetId": "{globalAssetID of your AAS}",
 	"idShort": "{your AAS idShort}",
-	"id": "https://dpp40.harting.com/shells/ZSN1",
+	"id": "{your AAS identifier}",
 	"specificAssetIds": [
 		{
 			"name": "assetKind",
@@ -244,12 +244,12 @@ and feel free to change it.
 				{
 					"interface": "SUBMODEL-1.0",
 					"protocolInformation": {
-						"href": "https://techday1-repo2.admin-shell-io.com/shells/{your AASIdentifier}/submodels/{your Digital Nameplate Submode ID}"
+						"href": "https://techday2-repo1.admin-shell-io.com/shells/{your AASIdentifier}/submodels/{your Digital Nameplate Submode ID}"
 					}
 				}
 			],
 			"idShort": "DigitalNameplate",
-			"id": "{your Digital Nameplate Submode ID}",
+			"id": "{your Digital Nameplate Submode Identifier}",
 			"semanticId": {
 				"type": "ExternalReference",
 				"keys": [
