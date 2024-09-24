@@ -200,7 +200,7 @@ GET https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5
       "modelType": "Property"
     },
 ```
-* Upload the AAS Submodel to AASX Server (Repository) with `PUT https://techday2-repo1.admin-shell-io.com/submodels` by using `aasIdentifier` of your AAS as a Parameter as shown below
+* Upload the AAS Submodel to AASX Server (Repository) with `POST https://techday2-repo1.admin-shell-io.com/submodels` by using `aasIdentifier` of your AAS as a Parameter as shown below
 
 <img width="1444" alt="image" src="https://github.com/user-attachments/assets/9865d4a5-9a4d-4f98-9399-ea0a3ab01515">
 
