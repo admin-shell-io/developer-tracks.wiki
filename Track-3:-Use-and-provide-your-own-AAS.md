@@ -268,7 +268,7 @@ and feel free to change it.
 	]
 }
 ```
-* Upload it with `PUT https://techday2-registry.admin-shell-io.com/shell-descriptors/` by using your JSON as body.
+* Upload it with `POST https://techday2-registry.admin-shell-io.com/shell-descriptors/` by using your JSON as body.
 5. (optional) ”exchange” AAS with any other participant
 
 > (*) empty means here an AAS without any submodels
