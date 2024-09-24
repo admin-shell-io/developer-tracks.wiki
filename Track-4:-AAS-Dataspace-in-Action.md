@@ -148,7 +148,8 @@ More details on Security can be found [here](https://github.com/eclipse-basyx/ba
 * The administrator of the system controls the Policy inside the Submodel.
 * Rules can be added or deleted while the system is running.
 
-<img width="634" alt="image" src="DynamicRBACMgmt.png">
+![DynamicRBACMgmt](https://github.com/user-attachments/assets/0e9ef311-b06e-4d58-bb7e-0aef99809653)
+
 
 ### Interaction With AAS DS4E with Postman
 
@@ -186,7 +187,7 @@ More details on Security can be found [here](https://github.com/eclipse-basyx/ba
 | ManufacturerTyre  | dave   | dave  |
 
 
-<img width="634" alt="image" src="image.png">
+![image](https://github.com/user-attachments/assets/e6399953-6153-47fa-bcb7-cfeec4169625)
 
 * When Frame Supplier delivers the product they also add a policy/rule (using Dynamic RBAC) so that the manufacturer can see the Digital Twin of the supplied product.
   - Postman -> AASDataspace -> Rules -> Frame (In Postman collection)
@@ -201,7 +202,8 @@ More details on Security can be found [here](https://github.com/eclipse-basyx/ba
 	- Postman -> AASDataspace -> Rules -> Tyre
 	- Login to the UI using manufacturer account (same credentials as above) to see if the Tyre AAS exists
 
-  <img width="634" alt="image" src="BicycleExampleDataspaceFlow.png">
+![BicycleExampleDataspaceFlow](https://github.com/user-attachments/assets/ba961f0c-e5d1-493f-a5d3-f1d87c887b70)
+
 
 * When manufacturer opens the AAS GUI, and login through its own credentials, they can see the digital twins of the products provided by the suppliers.
 * If Manufacturer tries to update some property value such as MaxLoadCapacity then they cannot do it because they have no rights for that.
