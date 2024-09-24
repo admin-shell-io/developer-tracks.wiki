@@ -97,7 +97,7 @@ Note that `aasIdentifier` is the AAS ID in base64url format. Feel free to use to
 * Analyze the outcome of the JSON, select an AAS and find the endpoint of this specific AAS.
 * Example:
 ```
-https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ
+https://techday2-repo1.admin-shell-io.com/shells/aHR0cHM6Ly9kcHA0MC5oYXJ0aW5nLmNvbS9zaGVsbHMvWlNOMQ
 ```
 
 old example to "wrong" repository: 
