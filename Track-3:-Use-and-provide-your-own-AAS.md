@@ -107,11 +107,11 @@ https://techday1-repo1.admin-shell-io.com/shells/aHR0cHM6Ly96dmVpLm9yZy9kZW1vL2F
 
 3. Access the selected AAS type in the AAS repository 
 * Based on the selected AAS type, get the endpoint of the AAS repository
-* Example `GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}`
+* Example `GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}`
 * Optionally, go to the repository and look for all available AAS
 
 4. Download the AAS in JSON format
-* Example by executing `GET https://techday1-repo1.admin-shell-io.com/shells/{aasIdentifier}`
+* Example by executing `GET https://techday2-repo1.admin-shell-io.com/shells/{aasIdentifier}`
 * Use your client to either directly download the JSON or Copy-Paste the outcome into your code editor.
 
 5. Download the Submodel Digital Nameplate of the selected AAS Type
