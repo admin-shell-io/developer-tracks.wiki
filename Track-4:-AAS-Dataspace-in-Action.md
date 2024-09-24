@@ -245,4 +245,4 @@ clean install
 * Resources: https://oc.iese.de/index.php/s/AlfERXOMdqlu8PU  (Password: FraunhoferIESE24)
 * BaSyx GitHub: https://github.com/eclipse-basyx/basyx-java-server-sdk
 * AAS Dataspace Dashboard: https://dataspace.digital-twin.host/aas-dataspace-dashboard/
-* IDTA SMT Repo : http://http://smt-repo.admin-shell-io.com/
+* IDTA SMT Repo : //http://smt-repo.admin-shell-io.com/
