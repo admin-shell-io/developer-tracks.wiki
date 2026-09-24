@@ -55,7 +55,7 @@ VoltaForge, ArcCell, and every document referenced from their submodels are enti
  
 ### Step 0: Get Your Starter File
  
-- Download your assigned file - `VoltaForge_ProviderA_battery-NN.aasx` or `ArcCell_ProviderB_battery-NN.aasx`, where `NN` is your battery number
+- Download your assigned file from [Starter AASX Files](https://github.com/admin-shell-io/developer-tracks/tree/main/Track%205) - `VoltaForge_ProviderA_battery-NN.aasx` or `ArcCell_ProviderB_battery-NN.aasx`, where `NN` is your battery number
 - Open it in **AAS Editor** using your ADX Hub login
 Your file already contains all 8 submodels and every identifier (AAS id, product ID, submodel ids) pre-set and unique to your battery number. Everything is pre-filled except 5 fields, on purpose.
  
@@ -116,7 +116,8 @@ Two entirely separate, independently hosted systems were behind every passport i
  
 ## Links
  
-- AAS Editor (ADX Hub): [**[ADX-Hub]**](https://adx-hub.com/)
+- Starter AASX File: [Starter AASX Files](https://github.com/admin-shell-io/developer-tracks/tree/main/Track%205)
+- AAS Editor (ADX Hub): [ADX-Hub](https://adx-hub.com/)
 - Provider A AAS Repository: <https://provider-a.adx-hub.com/api/v3.2>
 - Provider B AAS Repository: <https://provider-b.adx-hub.com/api/v3.2>
 - DPP Viewer: <https://dpp-viewer.adx-hub.com/>
